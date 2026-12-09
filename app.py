@@ -29,7 +29,7 @@ if force or age is None or age > STALE_HOURS:
         solver.update()
     st.rerun() if force else None
 
-text = st.text_area("Paste the groups page here (Ctrl+A, Ctrl+C on the site, then Ctrl+V)", height=200)
+text = st.text_area("Paste the groups page here (Ctrl+A, Ctrl+C on https://hockeychallengehelper.com, then Ctrl+V)", height=200)
 
 if st.button("Pick", type="primary") and text.strip():
     with st.spinner("Scoring players..."):
