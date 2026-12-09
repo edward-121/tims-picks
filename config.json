@@ -1,0 +1,26 @@
+{
+  "_comment": "Tune these weights. score = (sum of weight * stat) * opponent_factor * home_factor. Set a weight to 0 to ignore that stat.",
+  "weights": {
+    "season_goals_per_game": 2.0,
+    "recent_goals_per_game": 1.0,
+    "shots_per_game": 0.15,
+    "powerplay_goals_per_game": 1.0,
+    "toi_minutes_per_game": 0.005,
+    "season_points_per_game": 0.1,
+    "recent_points_per_game": 0.1
+  },
+  "_weights_comment": "Tims Hockey Challenge only rewards GOALS, so goal stats dominate. Points weights are small tie-breakers.",
+  "recent_games": 5,
+  "opponent_defense": {
+    "ga_per_game": 0.1,
+    "ga_l10": 0.1,
+    "shots_against": 0.01,
+    "penalty_kill": 0.01
+  },
+  "_opponent_comment": "Matchup multiplier = product of (opponent stat / league avg) ** weight. ga_per_game = season goals allowed/game, ga_l10 = goals allowed/game over last 10 (current form), shots_against = shots allowed/game, penalty_kill = weak PK boost, scaled by how many of the player's goals are on the PP. 0 = ignore that stat.",
+  "home_bonus": 0.01,
+  "min_games_played": 3,
+  "exclude_injury_statuses": ["Out", "Injured Reserve", "IR", "Long Term Injured Reserve", "Suspension"],
+  "penalize_injury_statuses": {"Day-To-Day": 0.85, "Questionable": 0.85},
+  "require_game_today": true
+}

@@ -1,0 +1,13 @@
+# Paste today's Tim Hortons groups here (copy names from the app).
+# Lines starting with "Group" begin a new group. One player per line.
+Group 1
+Connor McDavid
+Leon Draisaitl
+Nathan MacKinnon
+
+Group 2
+Mattias Ekholm
+Zach Hyman
+
+Group 3
+Evan Bouchard
