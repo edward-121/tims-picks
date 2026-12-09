@@ -3,7 +3,7 @@
   "weights": {
     "season_goals_per_game": 2.0,
     "recent_goals_per_game": 1.0,
-    "shots_per_game": 0.15,
+    "shots_per_game": 0.3,
     "powerplay_goals_per_game": 1.0,
     "toi_minutes_per_game": 0.005,
     "season_points_per_game": 0.1,
@@ -12,8 +12,8 @@
   "_weights_comment": "Tims Hockey Challenge only rewards GOALS, so goal stats dominate. Points weights are small tie-breakers.",
   "recent_games": 5,
   "opponent_defense": {
-    "ga_per_game": 0.1,
-    "ga_l10": 0.1,
+    "ga_per_game": 0.2,
+    "ga_l10": 0.15,
     "shots_against": 0.01,
     "penalty_kill": 0.01
   },
